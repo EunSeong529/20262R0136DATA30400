@@ -1,0 +1,17 @@
+/data/
+/outputs/
+/project_release.zip
+/.venv/
+/.cache/
+__pycache__/
+*.py[cod]
+*.pt
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
